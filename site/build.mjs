@@ -109,7 +109,7 @@ ${body}
     <div class="foot-grid">
       <div class="foot-brand"><a class="logo" href="${P}"><img src="${SITE.base}img/icon-64.png" width="26" height="26" alt=""><span>Writeshaper</span></a><p>${esc(f.about)}</p></div>
       <div><b>${esc(f.product)}</b><a href="${P}#try">${esc(n.try)}</a><a href="${P}features.html">${esc(n.features)}</a><a href="${P}download.html">${esc(n.download)}</a><a href="${SITE.github}/releases">${esc(f.changelog)}</a></div>
-      <div><b>${esc(f.help)}</b><a href="${P}faq.html">${esc(n.faq)}</a><a href="${P}privacy.html">${esc(n.privacy)}</a><a href="${SITE.github}/issues">${esc(f.report)}</a></div>
+      <div><b>${esc(f.help)}</b><a href="${P}faq.html">${esc(n.faq)}</a><a href="${P}privacy.html">${esc(n.privacy)}</a><a href="${SITE.github}/issues">${esc(f.report)}</a><a href="https://discord.gg/ENSTjVpJj8" rel="noopener">Discord</a></div>
       <div><b>Hollowbit</b><a href="${SITE.studio}">${esc(f.studio)}</a><a href="${SITE.github}">GitHub</a><a href="${SITE.tip}">${esc(f.support)}</a></div>
     </div>
     <div class="foot-mark" aria-hidden="true">Writeshaper</div>
