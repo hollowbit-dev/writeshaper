@@ -140,6 +140,7 @@ function createTray() {
     { type: 'separator' },
     { label: 'Open Writeshaper', click: () => showMain('write') },
     { label: 'Settings…', click: () => showMain('settings') },
+    { label: 'Join the Hollowbit Discord', click: () => shell.openExternal(require('./discord-menu').DISCORD_URL) },
     { type: 'separator' },
     { label: 'Quit Writeshaper', role: 'quit' },
   ]);
@@ -227,7 +228,7 @@ function wire() {
   ipcMain.handle('skip-version', (_e, v) => store.set({ skipVersion: v }));
 }
 
-app.whenReady().then(() => {
+app.whenReady().then(() => { require('./discord-menu').addDiscordMenu();
   store.load();
   nativeTheme.themeSource = store.settings.theme || 'system';
   models = createModels(app, (p) => {
